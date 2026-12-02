@@ -142,6 +142,7 @@ namespace WindowsFormsApp1
             this.checkBox1.TabIndex = 8;
             this.checkBox1.Text = "Групповые занятия, руб.";
             this.checkBox1.UseVisualStyleBackColor = true;
+            this.checkBox1.CheckedChanged += new System.EventHandler(this.Select_dop_uslug);
             // 
             // checkBox2
             // 
@@ -152,6 +153,7 @@ namespace WindowsFormsApp1
             this.checkBox2.TabIndex = 9;
             this.checkBox2.Text = "Бассейн, руб.";
             this.checkBox2.UseVisualStyleBackColor = true;
+            this.checkBox2.CheckedChanged += new System.EventHandler(this.Select_dop_uslug);
             // 
             // checkBox3
             // 
@@ -162,6 +164,7 @@ namespace WindowsFormsApp1
             this.checkBox3.TabIndex = 10;
             this.checkBox3.Text = "Сауна, руб.";
             this.checkBox3.UseVisualStyleBackColor = true;
+            this.checkBox3.CheckedChanged += new System.EventHandler(this.Select_dop_uslug);
             // 
             // label6
             // 
@@ -184,10 +187,15 @@ namespace WindowsFormsApp1
             // comboBox1
             // 
             this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Items.AddRange(new object[] {
+            "Базовый",
+            "Стандартный",
+            "Премиум"});
             this.comboBox1.Location = new System.Drawing.Point(248, 64);
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(98, 21);
             this.comboBox1.TabIndex = 13;
+            this.comboBox1.SelectionChangeCommitted += new System.EventHandler(this.Selection_tarif);
             // 
             // textBox1
             // 
@@ -237,10 +245,17 @@ namespace WindowsFormsApp1
             // comboBox2
             // 
             this.comboBox2.FormattingEnabled = true;
+            this.comboBox2.Items.AddRange(new object[] {
+            "1 месяц",
+            "3 месяца",
+            "6 месяцов",
+            "1 год"});
             this.comboBox2.Location = new System.Drawing.Point(248, 273);
             this.comboBox2.Name = "comboBox2";
             this.comboBox2.Size = new System.Drawing.Size(100, 21);
             this.comboBox2.TabIndex = 19;
+            this.comboBox2.Text = "1 месяц";
+            this.comboBox2.SelectionChangeCommitted += new System.EventHandler(this.Lenght_tarifs);
             // 
             // textBox6
             // 
